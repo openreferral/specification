@@ -212,7 +212,7 @@ typing-extensions==4.5.0
     # via myst-parser
 uri-template==1.2.0
     # via jsonschema
-urllib3==2.6.3
+urllib3==2.8.0
     # via
     #   requests
     #   transifex-client
