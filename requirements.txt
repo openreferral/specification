@@ -137,7 +137,7 @@ referencing==0.35.1
     #   sphinxcontrib-opendataservices-jsonschema
 regress==2024.11.1
     # via check-jsonschema
-requests==2.32.4
+requests==2.33.0
     # via
     #   check-jsonschema
     #   hsds-schema-tools
